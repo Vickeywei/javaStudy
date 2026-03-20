@@ -1,0 +1,25 @@
+# OpenClaw workspace files
+.openclaw/
+.openclaw/
+skills/
+BOOTSTRAP.md
+AGENTS.md
+SOUL.md
+USER.md
+IDENTITY.md
+TOOLS.md
+HEARTBEAT.md
+MEMORY.md
+memory/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
